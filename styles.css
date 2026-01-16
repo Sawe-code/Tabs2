@@ -1,0 +1,111 @@
+/* Container for the About section */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f4f4f4;
+    padding: 30px 20px;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Main title */
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 4px;
+    color: #333;
+    text-align: center;
+}
+
+/* Intro paragraph */
+.paragraph {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+    max-width: 700px;
+}
+
+/* Image container and image styling */
+.image {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.image img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    min-width: 250px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.image img:hover {
+    transform: scale(1.05);
+}
+
+/* Tabs Section */
+.tabs-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* Tabs buttons container */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* Individual buttons */
+.tabs button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ddd;
+    color: #333;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+/* Hover and active button style */
+.tabs button:hover,
+.tabs button.active {
+    background-color: #555;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Tab title (h2) */
+.tab {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+    color: #333;
+    text-align: center;
+}
+
+/* Tab content text */
+.tab-text {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 750px;
+    text-align: center;
+    color: #555;
+    padding: 0 15px;
+}
